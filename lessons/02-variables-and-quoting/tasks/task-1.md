@@ -11,3 +11,5 @@ Write `task-1.sh` that prints a single line:
 - `<kernel-version>` is the output of `uname -r`.
 
 Use double quotes and command substitution. Do not use `echo -e`.
+
+

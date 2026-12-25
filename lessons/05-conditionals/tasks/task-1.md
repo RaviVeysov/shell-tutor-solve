@@ -11,3 +11,5 @@ Write `task-1.sh` that takes one numeric argument (0–100) and prints a letter 
 | below 60    | F     |
 
 Reject invalid input (no argument, or out-of-range) with a usage message to stderr and exit code 1.
+
+

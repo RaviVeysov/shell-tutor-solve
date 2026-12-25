@@ -1,14 +1,16 @@
 #!/usr/bin/env bash
+set -euo pipefail
 # Variable assignment and expansion. No spaces around the '='!
 
 name="Ada"
 year=1815
-echo "Name: $name, year: $year"
+echo "Name: $name"
+echo "Year: $year"
 
 # Curly braces disambiguate where the variable name ends.
 greeting="Hello"
 echo "${greeting}World"      # prints HelloWorld
-echo "$greetingWorld"        # prints nothing — $greetingWorld is a different (unset) var
+echo "${greeting}World"        # əvvəlki $greetingWorld boş (unset) dəyişən idi
 
 # readonly locks the value; trying to reassign is an error.
 readonly LANGUAGE="bash"
@@ -17,4 +19,4 @@ echo "LANGUAGE=$LANGUAGE"
 # unset removes a variable.
 junk="will vanish"
 unset junk
-echo "junk after unset: '$junk'"
+echo " junk after unset: '${junk:-}'"
